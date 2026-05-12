@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Magnetos</string>
+    <string name="sensor_tab">Sensor</string>
+    <string name="map_tab">Mapa</string>
+    <string name="learn_tab">Aprender</string>
+    <string name="profile_tab">Perfil</string>
+</resources>
